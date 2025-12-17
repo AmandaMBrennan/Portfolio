@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+     <title> My Portfolio </title>
+     <meta charset="UTF-8">
+     <meta name="description" content=" My Portfolio">
+     <meta name="keywords" content="portfolio,me,about,course,html,css">
+     <meta name="author"content="Amanda Brennan">
+     <meta name="viewport"content="width-device-width,inital-scale=1.0">
+
+     <link rel="stylesheet" href="port-style-sheet.css"/>
+     <link rel="stylesheet" href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css 
+     integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+     crossorigin="anonymous" referrerpolicy="no-referrer"/>
+     <link href="https://fonts.googleapis.com/css2?family=Playwrite+DK+Loopet+Guides&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+     <!-- This is the Navigation section-->
+
+     <nav class="navigation">
+        <ul>
+          <li> <a href="#home-section">Home</a></li>
+          <li> <a href="#about-section">About</a></li>
+          <li> <a href="#skills-section">Skills</a></li>
+          <li> <a href="#projects-section">Projects</a></li>
+          <li> <a href="#contact-section">Contact</a></li>
+       </ul> 
+      </nav>
+
+ <!--This is the header section-->
+
+<header>
+
+<div class="header">
+<h2> Welcome to my Portfolio page</h2>
+</div>
+
+</header>
+
+<!--This is the main section-->
+
+<main> 
+
+<p style="text-decoration:underline;"> Amanda Brennan</p>
+
+<div id="img-change">
+<img src="women.jpg" alt=" a women on her computer">
+</div>
+
+<section>
+<h4>Home section!</h4>
+<br/>
+<div id="home-section"> <p style="font: size 13px;">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+  Eveniet commodi ad officiis minima optio quas modi quibusdam amet aut, molestiae mollitia soluta, 
+  sapiente officia aliquid quam? Esse magni deserunt quos.
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+  Eveniet commodi ad officiis minima optio quas modi quibusdam amet aut, molestiae mollitia soluta, 
+  sapiente officia aliquid quam? Esse magni deserunt quos</p> </div>
+</section>
+
+<section>
+  <h4> About Section!</h4>
+  <br/>
+<div id="about-section"> <p style="font: size 13px;">Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+  Ducimus doloribus perspiciatis dicta itaque deleniti, beatae sit voluptatum saepe totam incidunt sequi laudantium quis odit, 
+  corrupti quo delectus assumenda laborum numquam?
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+  Eveniet commodi ad officiis minima optio quas modi quibusdam amet aut, molestiae mollitia soluta, 
+  sapiente officia aliquid quam? Esse magni deserunt quos </p></div>
+</section>
+
+<section>
+  <h4>Skills Section!</h4>
+  <br/>
+<div id="skills-section"> <p style="font: size 13px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+  Minima pariatur voluptatem nemo perferendis quae recusandae repellendus provident distinctio earum quia ut deleniti cumque facere corporis reprehenderit,
+   animi ad. Sapiente, non.
+   Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+   Eveniet commodi ad officiis minima optio quas modi quibusdam amet aut, molestiae mollitia soluta, 
+   sapiente officia aliquid quam? Esse magni deserunt quos </p></div>
+   </section>
+
+<section>
+   <h4>Projects Section!</h4>
+<br/>
+<div id="projects-section"> <p style="font: size 13px;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+  Excepturi mollitia eius nam ad est officia dolore rem, aspernatur eveniet, molestiae quidem corporis 
+  ratione ducimus minus blanditiis quod aliquid incidunt velit.
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+  Eveniet commodi ad officiis minima optio quas modi quibusdam amet aut, molestiae mollitia soluta, 
+  sapiente officia aliquid quam? Esse magni deserunt quos</p><br/>
+</div>
+</section>
+</main>
+
+<!--This is my image section-->
+  <section>
+   
+<div id="project-section-images">
+
+<div id="project-grid-section">
+
+<figure>
+  <img id="cat-img" src="cat.jpg" alt="ginger cat in a balck and white photo" title=" Ginger Cat"/>
+</figure>
+
+<figure>
+  <img id="chessboard-img" src="chessboard.jpg" alt=" chessboard in a black and white photo" title="Chessboard"/>
+</figure>
+
+<figure>
+  <img id="tree-img" src="tree.jpg" alt="black and white tree" title="Tree"/>
+</figure>
+
+<figure>
+  <img id="water-img" src="water.jpg" alt="water splashing donw from the sky" title="Water"/>
+</figure>
+
+     
+</div>
+</div>
+</div>
+
+</section>
+
+  <!--Contact section-->
+
+  <h4> Contact Section!</h4>
+<div id="contact-section"> 
+
+  <h5 style="text-decoration:underline; font-size:15px; padding:8px;">Please email below if you have any queries.</h5>
+  <br/>
+
+  <!--Contact form-->
+
+  <section>
+    <form action="form-handler.php" method="post">
+      <div id="contact-form">
+        <div id="contact-box">
+          <br/>
+          <label for="first-name">First Name</label><br/>
+          <input type="text" id="first-name" name="first-name" value="Name here"><br/><br/>
+    
+          <label for="surname">Surname</label><br/>
+          <input type="text" id="surname" name="surname" value="Surname here"><br/><br/>
+    
+          <label for="email-address">Email Address</label><br/>
+          <input type="email" id="email-address" name="email-address" value="Email address"><br/><br/>
+    
+          <input id="submit-button" type="submit" value="Submit">
+          
+           <a id="email-button" href="mailto:hello@outlook.com"> Email us</a>
+         </div>
+      </div>
+    </form>
+  </section>
+
+
+<!--Map section-->
+<section>
+
+  <section id="map-section">
+    <h2 id="find-us-map">Find us!</h2>
+    <div>
+      <iframe src="https://www.google.com/maps/embed?pb=YOUR_MAP_EMBED_CODE"
+      title="Find us"
+      width="750"
+      height="250"
+      loading="lazy"
+      scrolling="yes"
+      sandbox="allow-scripts allow-same-origin allow-popups"
+      referrerpolicy="no-referrer-when-downgrade">
+      <p> Your browser does not support iframes.</p>
+  
+    </iframe>
+    </div>
+ </section>
+
+
+ <!-- This is the footer section -->
+
+ <footer>
+
+   <p id="footer-content"> &copy;2025 Amanda's Portfolio. All rights reserved.</p>
+
+   <ul class="footer-links">
+
+    <li> <a href="#home-section">Home</a></li>
+    <li> <a href="#about-section">About</a></li>
+    <li> <a href="#skills-section">Skills</a></li>
+    <li> <a href="#projects-section">Projects</a></li>
+    <li> <a href="#contact-section">Contact</a></li>
+   </ul>
+  
+
+  <!-- The Footer socilas-->
+   
+  <p class="footer-socials">
+
+
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    </p>
+
+</footer>
+</body>
+</html>
+
